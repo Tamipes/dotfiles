@@ -30,6 +30,7 @@ alias ls='ls -lha --color=auto --hyperlink=auto'
 alias grep='grep --color=auto'
 alias df='df -h'
 alias du='du -h'
+alias perf='systemd-run --wait --pty --collect -p IPAccounting=yes --uid=$USER $(env | grep -v "^_=" | sed "s/=.*//" | sed "s/^/-E /" | tr "\n" " ")'
 # Nix aliases here:
 alias nrun='nix run . --'
 alias nbuild='nix build .'
