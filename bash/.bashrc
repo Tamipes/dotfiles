@@ -41,6 +41,7 @@ alias gs='git status'
 alias gl='git log --oneline --graph'
 alias gla='git log --oneline --graph --all'
 alias gaa='git add .'
+alias gai='git add -i'
 alias gp='git push'
 alias gd='git diff'
 gdd() {
