@@ -12,6 +12,13 @@ if [ -f "$HOME/.config/old.bashrc" ]; then
     . "$HOME/.config/old.bashrc"
 fi
 
+PRE_CONFIG="$HOME/.config/tamipes/bash/pre.sh"
+POST_CONFIG="$HOME/.config/tamipes/bash/post.sh"
+
+if [ -f "$PRE_CONFIG" ]; then
+  . "$PRE_CONFIG"
+fi
+
 if [[ $EUID -eq 0 ]]; then
     PSCN='\e[1;31m'
 fi
@@ -207,3 +214,8 @@ then
   }
 fi
 
+if [[ -n "$POST_CONFIG" ]]; then
+  if [ -f "$POST_CONFIG" ]; then
+    . "$POST_CONFIG"
+  fi
+fi
