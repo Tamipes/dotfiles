@@ -1,4 +1,5 @@
-theme = "new-tami"
+# theme = "new-tami"
+theme = "ferra"
 
 [editor]
 auto-format = true
